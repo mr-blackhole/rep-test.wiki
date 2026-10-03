@@ -1,1 +1,1 @@
-`x</kbd><img src=x onerror=alert(1)>`
+[text](`x</kbd><img src=x onerror=alert(1)>`)`x</kbd><img src=x onerror=alert(1)>`
