@@ -1,0 +1,8 @@
+T
+=
+
+.. |x| raw:: html
+
+   <script>alert('substitution raw')</script>
+
+|x|
